@@ -24,4 +24,4 @@ An analysis of 12,217 LinkedIn job postings: cleaning, skill insights, a role-fa
 2. Add a Gemini API key as a Colab secret named `GEMINI_API_KEY`.
 3. Choose **Runtime → Run all** and upload `job_postings.csv`, `job_skills.csv` and `job_summary.csv` when asked.
 
-The data files are not in this repository. Data source: PASTE-DATASET-LINK-HERE
+The data files are not in this repository. Data source: [Data Science Job Postings & Skills (2024)](https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills) by asaniczka, on Kaggle.
